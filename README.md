@@ -69,9 +69,11 @@ I enjoy working across frontend and backend technologies, solving development ch
 
 <h2 align="center">⚡ Technical Expertise</h2>
 
-<table width="100%">
+<!-- FRONTEND DEVELOPMENT BOX -->
+
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
 <h3>🎨 Frontend Development</h3>
 
@@ -79,17 +81,24 @@ I enjoy working across frontend and backend technologies, solving development ch
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,gsap&theme=dark" alt="Frontend Skills"/>
 </p>
 
-<ul>
-<li><b>HTML5</b> — Semantic HTML and Web Structure</li>
-<li><b>CSS3</b> — Responsive Design and Styling</li>
-<li><b>JavaScript</b> — Modern JavaScript and DOM</li>
-<li><b>React.js</b> — Components, Hooks and UI Development</li>
-<li><b>Tailwind CSS</b> — Utility-First Styling</li>
-<li><b>GSAP</b> — Web Animations and Interactive Experiences</li>
-</ul>
+- **HTML5** — Semantic HTML and Web Structure
+- **CSS3** — Responsive Design and Styling
+- **JavaScript** — Modern JavaScript and DOM
+- **React.js** — Components, Hooks and UI Development
+- **Tailwind CSS** — Utility-First Styling
+- **GSAP** — Web Animations and Interactive Experiences
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
+
+<br/>
+
+<!-- BACKEND DEVELOPMENT BOX -->
+
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
+<tr>
+<td width="100%" valign="top">
 
 <h3>⚙️ Backend Development</h3>
 
@@ -97,18 +106,22 @@ I enjoy working across frontend and backend technologies, solving development ch
 <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Skills"/>
 </p>
 
-<ul>
-<li><b>Node.js</b> — Server-Side Development</li>
-<li><b>Express.js</b> — Backend and API Development</li>
-<li><b>REST APIs</b> — API Development and Integration</li>
-<li><b>Mongoose</b> — MongoDB Object Data Modeling</li>
-</ul>
+- **Node.js** — Server-Side Development
+- **Express.js** — Backend and API Development
+- **REST APIs** — API Development and Integration
+- **Mongoose** — MongoDB Object Data Modeling
 
 </td>
 </tr>
+</table>
 
+<br/>
+
+<!-- DATABASE TECHNOLOGIES BOX -->
+
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
 <h3>🗄️ Database Technologies</h3>
 
@@ -116,13 +129,20 @@ I enjoy working across frontend and backend technologies, solving development ch
 <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="Database Skills"/>
 </p>
 
-<ul>
-<li><b>MongoDB</b> — NoSQL Database</li>
-<li><b>SQL</b> — Relational Database and Queries</li>
-</ul>
+- **MongoDB** — NoSQL Database
+- **SQL** — Relational Database and Queries
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
+
+<br/>
+
+<!-- DEVELOPER TOOLS BOX -->
+
+<table width="100%" border="1" cellpadding="12" cellspacing="0">
+<tr>
+<td width="100%" valign="top">
 
 <h3>🧰 Developer Tools</h3>
 
@@ -130,17 +150,17 @@ I enjoy working across frontend and backend technologies, solving development ch
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Developer Tools"/>
 </p>
 
-<ul>
-<li><b>Git</b> — Version Control</li>
-<li><b>GitHub</b> — Code Hosting and Collaboration</li>
-<li><b>VS Code</b> — Development Environment</li>
-<li><b>Postman</b> — API Testing</li>
-<li><b>npm</b> — Package Management</li>
-</ul>
+- **Git** — Version Control
+- **GitHub** — Code Hosting and Collaboration
+- **VS Code** — Development Environment
+- **Postman** — API Testing
+- **npm** — Package Management
 
 </td>
 </tr>
 </table>
+
+<br/>
 
 <div align="center">
 
@@ -148,8 +168,10 @@ I enjoy working across frontend and backend technologies, solving development ch
 
 <img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript"/>
 
+<p>
 <img src="https://img.shields.io/badge/TypeScript-Learning-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript Learning"/>
 <img src="https://img.shields.io/badge/Generative_AI-Exploring-8B5CF6?style=flat-square" alt="Generative AI"/>
+</p>
 
 </div>
 
